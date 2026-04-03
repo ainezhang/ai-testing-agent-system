@@ -1,0 +1,10 @@
+[project]
+name = "ai-testing-agent-system"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.2.14",
+    "langchain-deepseek>=1.0.1",
+    "langchain-mcp-adapters>=0.2.2",
+    "langgraph-cli[inmem]>=0.4.19",
+]
